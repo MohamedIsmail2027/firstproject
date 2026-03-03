@@ -1,0 +1,29 @@
+/* h1{
+    color: #f106f1;
+    animation: text 1s linear;
+    text-align: center;
+}
+@keyframes text {
+    from{
+        transform: translate(-300px);
+    }
+    to{
+        transform: translate(0);
+    }
+} */
+ form{
+    background-color: rgb(252, 245, 245);
+    height: 400px;
+    width: 300px;
+ }
+ input{
+    background-color: blanchedalmond;
+    color: black;
+ }
+ button{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    
+ }
+ 

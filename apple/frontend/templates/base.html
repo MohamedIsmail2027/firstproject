@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Details</title>
+</head>
+<body>
+    <h2>Car Details</h2>
+    <table border=1>
+        <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>MODEL</th>
+            <th>PRICE</th>
+            <th>Delete</th>
+        </tr>
+         {% for i in data_key  %}
+        <tr>
+            <td>{{i.id}}</td>
+            <td>{{i.car_name}}</td>
+            <td>{{i.car_model}}</td>
+            <td>{{i.car_price}}</td>
+            <td><a href="{% url "delete_url_name" i.id %}">Delete</a></td>
+            <td><a href="{% url 'update_url_name' i.id %}">UPDATE</a></td>
+        </tr>
+        
+        {% endfor %}
+    </table>
+</body>
+</html>

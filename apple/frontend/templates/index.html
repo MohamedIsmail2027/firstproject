@@ -1,0 +1,31 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static "css/style.css" %}">
+</head>
+<body>
+    {% comment %} <h1>Ismail</h1> {% endcomment %}
+    {% comment %} {% if role == 'admin' %}
+    <h1>welcome {{name}}</h1>
+    {% else %}
+    <h1>hello {{phone}}</h1>
+    {% endif %}
+
+    {% for i in phone %}
+    {{i}}
+    {% endfor %} {% endcomment %}
+    <form method="POST" action="{% url 'insert'%}">
+        {% csrf_token %}
+        
+        <input type="text" name="input_car"  placeholder="enter your car"><br>
+        <input type="text" name="input_model"   placeholder="enter your model" ><br>
+        <input type="number" name="input_price" placeholder="enter your price"><br>
+        <button type="submit">submit</button>
+    </form>
+
+</body>
+</html>

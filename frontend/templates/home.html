@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+    
+{% block content %}
+
+{% if role == 'Admin' %}
+<h1>welcome  {{name}}</h1>
+{% else %}
+<h2>welcome guest</h2>
+{% endif %}
+{% for i in list %}
+<p>the number is:{{i}}</p><br>
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="{% url 'update_url_name' data_key.id %}" method="POST">
+        {% csrf_token %}
+     <input type="text" name="input_car"     value="{{data_key.car_name}}">
+     <input type="text" name="input_model"   value="{{data_key.car_model}}">
+     <input type="number" name="input_price" value="{{data_key.car_price}}">
+     <button type="submit">submit</button>
+    </form>
+</body>
+</html>
